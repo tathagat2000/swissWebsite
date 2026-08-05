@@ -1,6 +1,8 @@
-# SwissStyle
+# swissWebsite
 
 Static, responsive rebuild inspired by the [Swiss Style Framer template](https://swissstyle.framer.website/).
+
+Local path: `/Users/tathagatshah/repos/swissWebsite`
 
 ## Status
 
